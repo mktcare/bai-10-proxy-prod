@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f3f7fb;
+  --background-soft: #f8fbff;
+  --foreground: #0f172a;
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-strong: #ffffff;
+  --line: rgba(148, 163, 184, 0.22);
+  --brand: #2563eb;
+  --brand-soft: #dbeafe;
+  --accent: #0f172a;
+  --accent-soft: #e2e8f0;
+}
+
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.08), transparent 24%),
+    radial-gradient(circle at top right, rgba(14, 165, 233, 0.06), transparent 22%),
+    linear-gradient(180deg, #f8fbff 0%, #f3f7fb 52%, #eef3f8 100%);
+  color: var(--foreground);
+  font-family: "Be Vietnam Pro", "Segoe UI", "Tahoma", sans-serif;
+  background-attachment: fixed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+*::selection {
+  background: rgba(37, 99, 235, 0.16);
+  color: #0f172a;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: rgba(37, 99, 235, 0.34);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}

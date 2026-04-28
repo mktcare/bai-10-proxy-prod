@@ -1,0 +1,17 @@
+.next
+.next.bak
+.npm-cache
+node_modules
+.env
+.env.local
+.env.*.local
+.vercel
+dist
+coverage
+*.log
+*.zip
+prisma/dev.db
+generated
+data/dong-bo-topproxy.json
+stderr.log
+*.tmp
